@@ -1,0 +1,9 @@
+"version":"0.2.0",
+"configuration":[
+    {
+        "type":"msedge",
+        "request":"main",
+        "name":"Web_development.html",
+        "file":"C:\Users\SRUSHTI\OneDrive\Desktop\Web_development.html"
+    }
+]
